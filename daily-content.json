@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T22:03:01.270615+00:00",
+  "generatedAt": "2026-12-04T11:29:37.502602+00:00",
   "courses": {
     "english": {
       "id": "english-2026-12-04-2",
@@ -106,24 +106,24 @@
   "news": [
     {
       "id": "gdi-2026-12-04-0",
+      "title": "Match Group’s Next CEO Connection Series to Take Place on December 16",
+      "date": "2026-12-04",
+      "summary": "Match Group will host the next edition of its CEO Connection Series on Wednesday, December 16, 2026, at 11 a.m. Source: Global Dating Insights",
+      "url": "https://www.globaldatinginsights.com/featured/match-group-ceo-connection-series-december-2026/"
+    },
+    {
+      "id": "gdi-2026-12-04-1",
       "title": "Meta Plans to Launch IRL App for Real-Life Social Connections",
       "date": "2026-12-03",
       "summary": "Meta is preparing to launch IRL (In Real Life), a standalone social discovery app that helps users find local events Source: Global Dating Insights",
       "url": "https://www.globaldatinginsights.com/featured/meta-irl-app-social-discovery-local-events/"
     },
     {
-      "id": "gdi-2026-12-04-1",
+      "id": "gdi-2026-12-04-2",
       "title": "Character.AI Names Winning Bidder in $32 Million Bankruptcy Auction",
       "date": "2026-12-03",
       "summary": "AI companion platform Character.AI has named Smirks and Pangs Acquisition LLC as the winning bidder for its consumer chatbot business. Source: Global Dating Insights",
       "url": "https://www.globaldatinginsights.com/featured/character-ai-bankruptcy-auction-acquisition/"
-    },
-    {
-      "id": "gdi-2026-12-04-2",
-      "title": "Match Group Outlines 2027 Strategy for Tinder, Hinge, and Its Smaller Brands",
-      "date": "2026-12-03",
-      "summary": "Match Group CFO Steven Bailey outlined the company’s product, monetisation and operational priorities for 2027 at the 30th Annual UBS Source: Global Dating Insights",
-      "url": "https://www.globaldatinginsights.com/featured/match-group-2027-strategy-tinder-hinge-ai/"
     }
   ]
 }
