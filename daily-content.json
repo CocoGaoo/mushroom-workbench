@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T10:37:39.983029+00:00",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T16:38:45.986420+00:00",
   "courses": {
     "english": {
-      "id": "english-2026-12-14-3",
-      "title": "Everyday English｜旅行团集合",
+      "id": "english-2026-12-16-3",
+      "title": "Everyday English｜工作社交",
       "focus": "关注问题、请求和确认三步；录下复述，第二遍只修一个问题。",
       "paragraphs": [
-        "Today I need to handle a problem during my trip. I booked the morning walking tour. I take a breath and explain the situation in one short sentence. I give the important details first, because the other person needs to know what happened before they can help me.",
-        "Then I make a clear and polite request: ‘Could you show me the meeting point?’ I listen for the key information, especially a time, place, price, or next action. If I miss a word, I ask the other person to say it again more slowly.",
+        "Today I need to handle a problem during my trip. It is my first time in London. I take a breath and explain the situation in one short sentence. I give the important details first, because the other person needs to know what happened before they can help me.",
+        "Then I make a clear and polite request: ‘What would you recommend nearby?’ I listen for the key information, especially a time, place, price, or next action. If I miss a word, I ask the other person to say it again more slowly.",
         "Before I leave, I repeat the plan in my own words. This gives the other person a chance to correct me. I do not need perfect grammar: explain what happened, ask for what I need, and confirm what I will do next."
       ],
       "translations": [
-        "今天练习旅行团集合。我先用一句短句说清情况：I booked the morning walking tour.",
-        "接着礼貌提出请求：Could you show me the meeting point?，重点听时间、地点、价格或下一步。",
+        "今天练习工作社交。我先用一句短句说清情况：It is my first time in London.",
+        "接着礼貌提出请求：What would you recommend nearby?，重点听时间、地点、价格或下一步。",
         "离开前用自己的话复述方案。解决问题不需要完美语法，按说明、请求、确认三步即可。"
       ],
       "words": [
         [
-          "meeting point",
-          "旅行团集合",
-          "I booked the morning walking tour."
+          "recommend",
+          "工作社交",
+          "It is my first time in London."
         ],
         [
           "explain",
@@ -57,16 +57,16 @@
       ],
       "correct": 1,
       "explanation": "请求放慢并复述能降低听力压力和误解风险。",
-      "apply": "用旅行团集合场景录一段30秒语音，包含问题、请求和确认。",
-      "example": "I booked the morning walking tour. Could you show me the meeting point? Let me confirm what I should do next."
+      "apply": "用工作社交场景录一段30秒语音，包含问题、请求和确认。",
+      "example": "It is my first time in London. What would you recommend nearby? Let me confirm what I should do next."
     },
     "economics": {
-      "id": "economics-2026-12-14-3",
-      "title": "沉没成本｜已经投入很多还要继续吗",
+      "id": "economics-2026-12-16-3",
+      "title": "替代效应｜推荐增长可能只是搬家",
       "focus": "关注机制、替代解释和下一步。第4轮练习。",
       "paragraphs": [
-        "今天的核心是：过去且不可收回的投入不应决定下一步。这个概念不是一句口号，而是帮助我们拆开现象、条件和行动。先描述发生了什么，再说明哪些是事实、哪些是解释，最后写出一个能够观察的变化。",
-        "具体例子：评估旧活动时用未来新增收益与未来成本比较，不因已投入运营工时就继续低效活动。 把动作做小，是为了降低启动成本并获得新信息。不要把一次结果当成永久结论，也不要用示例数字代替真实数据；先标清假设，再决定怎样验证。",
+        "今天的核心是：一个入口增长可能来自另一个入口下降。这个概念不是一句口号，而是帮助我们拆开现象、条件和行动。先描述发生了什么，再说明哪些是事实、哪些是解释，最后写出一个能够观察的变化。",
+        "具体例子：观察推荐房新增时，同时检查关注页和搜索页是否下降，并用全站有效互动判断净增长。 把动作做小，是为了降低启动成本并获得新信息。不要把一次结果当成永久结论，也不要用示例数字代替真实数据；先标清假设，再决定怎样验证。",
         "应用时问三个问题：如果这个解释成立，什么会先变化？还有什么原因会造成同样现象？最小验证动作是什么？这个顺序能把模糊感受变成可检查的判断，并帮助你说明结论的边界。"
       ],
       "remember": "合上内容后复述：现象—机制—替代解释—验证动作。",
@@ -79,15 +79,15 @@
       "correct": 2,
       "explanation": "能连接现象、机制和证据，概念才会帮助决策。",
       "apply": "选一个今天的真实现象，写一个机制假设、一个替代解释和最小验证。",
-      "example": "评估旧活动时用未来新增收益与未来成本比较，不因已投入运营工时就继续低效活动。"
+      "example": "观察推荐房新增时，同时检查关注页和搜索页是否下降，并用全站有效互动判断净增长。"
     },
     "psychology": {
-      "id": "psychology-2026-12-14-3",
-      "title": "注意力残留｜频繁切换为何更累",
+      "id": "psychology-2026-12-16-3",
+      "title": "行为激活｜先用小行动改变环境",
       "focus": "关注机制、替代解释和下一步。第4轮练习。",
       "paragraphs": [
-        "今天的核心是：切换后部分注意仍停留在上一件事。这个概念不是一句口号，而是帮助我们拆开现象、条件和行动。先描述发生了什么，再说明哪些是事实、哪些是解释，最后写出一个能够观察的变化。",
-        "具体例子：结束任务前写一句下一步和卡点，再切换；回来时直接从记录继续。 把动作做小，是为了降低启动成本并获得新信息。不要把一次结果当成永久结论，也不要用示例数字代替真实数据；先标清假设，再决定怎样验证。",
+        "今天的核心是：动力有时出现在行动之后。这个概念不是一句口号，而是帮助我们拆开现象、条件和行动。先描述发生了什么，再说明哪些是事实、哪些是解释，最后写出一个能够观察的变化。",
+        "具体例子：先做两分钟可见动作：打开文档、换衣服或走到门口，然后再决定是否继续。 把动作做小，是为了降低启动成本并获得新信息。不要把一次结果当成永久结论，也不要用示例数字代替真实数据；先标清假设，再决定怎样验证。",
         "应用时问三个问题：如果这个解释成立，什么会先变化？还有什么原因会造成同样现象？最小验证动作是什么？这个顺序能把模糊感受变成可检查的判断，并帮助你说明结论的边界。"
       ],
       "remember": "合上内容后复述：现象—机制—替代解释—验证动作。",
@@ -100,30 +100,30 @@
       "correct": 2,
       "explanation": "能连接现象、机制和证据，概念才会帮助决策。",
       "apply": "选一个今天的真实现象，写一个机制假设、一个替代解释和最小验证。",
-      "example": "结束任务前写一句下一步和卡点，再切换；回来时直接从记录继续。"
+      "example": "先做两分钟可见动作：打开文档、换衣服或走到门口，然后再决定是否继续。"
     }
   },
   "news": [
     {
-      "id": "gdi-2026-12-14-0",
-      "title": "Bangkok Accounts for 20% of Tinder Events Check-Ins Globally",
-      "date": "2026-12-14",
-      "summary": "Bangkok has emerged as Tinder’s leading market for in-person events, accounting for approximately 20% of global Tinder Events check-ins. Match Source: Global Dating Insights",
-      "url": "https://www.globaldatinginsights.com/featured/tinder-events-bangkok-global-check-ins/"
+      "id": "gdi-2026-12-16-0",
+      "title": "Sober Dating: A Growing Niche in the Online Dating Industry",
+      "date": "2026-12-15",
+      "summary": "Alcohol consumption is declining, and dating entrepreneurs are building businesses around the shift. Sober dating platforms now cater to a Source: Global Dating Insights",
+      "url": "https://www.globaldatinginsights.com/featured/sober-dating-a-growing-niche-in-the-online-dating-industry/"
     },
     {
-      "id": "gdi-2026-12-14-1",
-      "title": "South Korea’s Sinor Raises Funding to Expand Dating and Social Connections for Over-50s",
-      "date": "2026-12-14",
-      "summary": "South Korean startup Sinor has secured pre-Series A funding from Qnesty, NXVP and CNTTech. The company plans to improve its Source: Global Dating Insights",
-      "url": "https://www.globaldatinginsights.com/featured/sinor-funding-south-korea-senior-dating/"
+      "id": "gdi-2026-12-16-1",
+      "title": "UK Dating Searches Hit All-Time Low as Interest in Offline Dating Grows",
+      "date": "2026-12-15",
+      "summary": "Google’s 2026 Year in Search data reveals that UK search interest in “dating” has reached an all-time low. Meanwhile, searches Source: Global Dating Insights",
+      "url": "https://www.globaldatinginsights.com/featured/uk-dating-trends-2026-google-search/"
     },
     {
-      "id": "gdi-2026-12-14-2",
-      "title": "Google Warns Video Calls Are No Longer Enough to Verify a Date’s Identity",
-      "date": "2026-12-14",
-      "summary": "Google has warned that romance scammers are using real-time face-swapping and voice-cloning technology to impersonate people during video calls. Its Source: Global Dating Insights",
-      "url": "https://www.globaldatinginsights.com/featured/google-ai-deepfakes-romance-scams/"
+      "id": "gdi-2026-12-16-2",
+      "title": "Niche Dating Entrepreneur Launches Verification Platform Celesure",
+      "date": "2026-12-15",
+      "summary": "David Minns, the British dating entrepreneur behind Dinky One, Butterfly and Greed Dating, has launched Celesure, a verification platform for Source: Global Dating Insights",
+      "url": "https://www.globaldatinginsights.com/featured/celesure-dating-verification-platform/"
     }
   ]
 }
